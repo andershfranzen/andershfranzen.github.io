@@ -7,13 +7,13 @@ h1,h2{line-height:1.2;letter-spacing:-.03em}h1{font-size:clamp(2rem,6vw,3rem)}h2
 </style>
 <main><small>HORIZON &nbsp; / &nbsp; BUILD 5 &nbsp; / &nbsp; AMD64</small>
 <h1>A5OS testing archive</h1>
-<p><b>A5OS 0.15.1</b> for disposable test systems. This historical build predates the <a href="https://github.com/andershfranzen/a5os/commit/2a4ae75058d06ab6a2fd76fe24e7be78f6e1f890">Harbor ZIP security fixes</a>. It can change your desktop and sign-in. Take a VM snapshot before installing updates.</p>
-<p>Moving from <code>andershfranzen.github.io/a5os/apt</code>? Keep your verified signing key and the <code>stonking-testing</code> suite. Use the new archive address below. <a href="https://github.com/andershfranzen/a5os/blob/main/docs/updates.md#subscribe-an-installed-machine">Review the subscription steps</a> before applying the change.</p>
+<p><b>A5OS 0.15.1</b> for disposable test systems. This historical build predates the <a href="https://github.com/a5os-project/a5os/commit/2a4ae75058d06ab6a2fd76fe24e7be78f6e1f890">Harbor ZIP security fixes</a>. It can change your desktop and sign-in. Take a VM snapshot before installing updates.</p>
+<p>Moving from <code>andershfranzen.github.io/a5os/apt</code>? Keep your verified signing key and the <code>stonking-testing</code> suite. Use the new archive address below. <a href="https://github.com/a5os-project/a5os/blob/main/docs/updates.md#move-an-existing-testing-subscription">Review the subscription steps</a> before applying the change.</p>
 <h2>Verify the signing key</h2>
 <p>Confirm this full fingerprint with the publisher through a separate trusted channel before using the <a href="apt/a5os-archive-keyring.gpg">public key</a>. A copy from this site alone cannot establish trust.</p>
 <pre>70008C67B20C96DF473143043A516ABD59B839C7</pre>
 <h2>Preview the testing channel</h2>
-<p>Run from the <a href="https://github.com/andershfranzen/a5os/tree/c5f930a5dbc0c8c3bab98f7c63e336c21a89c58d">matching A5OS source tree</a>. This prints a proposed APT source. It leaves system settings unchanged.</p>
+<p>Run from the <a href="https://github.com/a5os-project/a5os/tree/c5f930a5dbc0c8c3bab98f7c63e336c21a89c58d">matching A5OS source tree</a>. This prints a proposed APT source. It leaves system settings unchanged.</p>
 <pre>archive=https://a5os-project.github.io/archive/apt
 key=a5os-archive-keyring.gpg
 curl -fsSLo "$key" "$archive/$key"
@@ -21,9 +21,9 @@ gpg --show-keys --with-fingerprint "$key"
 fingerprint=70008C67B20C96DF473143043A516ABD59B839C7
 ./a5os channel testing "$archive" \
   --key "$key" --fingerprint "$fingerprint"</pre>
-<p>After independently verifying the fingerprint, review the <a href="https://github.com/andershfranzen/a5os/blob/c5f930a5dbc0c8c3bab98f7c63e336c21a89c58d/docs/updates.md#subscribe-an-installed-machine">subscription and recovery guide</a>. Use <code>testing</code> for this archive. Only <a href="apt/dists/stonking-testing/InRelease">stonking-testing</a> is published. Keep the system security repositories enabled.</p>
+<p>After independently verifying the fingerprint, review the <a href="https://github.com/a5os-project/a5os/blob/c5f930a5dbc0c8c3bab98f7c63e336c21a89c58d/docs/updates.md#subscribe-an-installed-machine">subscription and recovery guide</a>. Use <code>testing</code> for this archive. Only <a href="apt/dists/stonking-testing/InRelease">stonking-testing</a> is published. Keep the system security repositories enabled.</p>
 <hr><h2>Installation media</h2>
-<p>The <a href="https://github.com/andershfranzen/a5os/releases/tag/v0.15.1%2Bubuntu26.10.5">Build 5 release</a> includes signed verification files and instructions for private builds. The ISO stays local. Use a disposable VM with a blank disk. Installation erases the entire selected disk without encryption.</p>
+<p>The <a href="https://github.com/a5os-project/a5os/releases/tag/v0.15.1%2Bubuntu26.10.5">Build 5 release</a> includes signed verification files and instructions for private builds. The ISO stays local. Use a disposable VM with a blank disk. Installation erases the entire selected disk without encryption.</p>
 <h2>Corresponding source</h2>
 <p>Download the <a href="source/build-5/README.txt">build instructions and source inventory</a>, <a href="source/build-5/SHA256SUMS">checksums</a> and <a href="source/build-5/SHA256SUMS.asc">detached signature</a>.</p><ul><li><a href="source/build-5/Apache-2.0">Apache-2.0</a> <small>12 KiB</small></li>
 <li><a href="source/build-5/DEPENDENCIES.txt">DEPENDENCIES.txt</a> <small>17 KiB</small></li>
@@ -52,4 +52,4 @@ fingerprint=70008C67B20C96DF473143043A516ABD59B839C7
 <li><a href="source/build-5/xdg-desktop-portal-gnome_51.0-0ubuntu1.debian.tar.xz">xdg-desktop-portal-gnome_51.0-0ubuntu1.debian.tar.xz</a> <small>9 KiB</small></li>
 <li><a href="source/build-5/xdg-desktop-portal-gnome_51.0-0ubuntu1.dsc">xdg-desktop-portal-gnome_51.0-0ubuntu1.dsc</a> <small>3 KiB</small></li>
 <li><a href="source/build-5/xdg-desktop-portal-gnome_51.0.orig.tar.xz">xdg-desktop-portal-gnome_51.0.orig.tar.xz</a> <small>200 KiB</small></li>
-</ul><hr><a href="https://github.com/andershfranzen/a5os/issues">Report a packaging issue</a></main></html>
+</ul><hr><a href="https://github.com/a5os-project/a5os/issues">Report a packaging issue</a></main></html>
