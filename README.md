@@ -9,7 +9,9 @@ signing fingerprint through a separate trusted channel before subscribing.
 
 The `apt/` directory holds the public certificate, signed indexes,
 by-hash files and package pool. Each directory in `source/` contains
-the corresponding source, checksums and licensing information for a build.
+the signed inventory and build instructions. Starting with Horizon 0.18,
+[GitHub releases](https://github.com/a5os-project/a5os/releases) host the large source files.
+The archive page links to each corresponding source and license.
 
 Publish only reviewed, signed output from the release machine. Keep older
 pool and by-hash files for clients with cached metadata. Verify the public

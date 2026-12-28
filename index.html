@@ -6,21 +6,21 @@
 h1,h2{line-height:1.2;letter-spacing:-.03em}h1{font-size:clamp(2rem,6vw,3rem)}h2{margin-top:2rem}a,strong{color:#ff965e}a{overflow-wrap:anywhere;text-underline-offset:.18em}pre{border:1px solid #444;border-radius:.75rem;padding:1rem;overflow:auto}code{overflow-wrap:anywhere}li{margin-block:.35rem}small{color:#c1bdb9}details{margin-top:1rem}summary{cursor:pointer}hr{border:none;border-top:1px solid #38383c;margin-block:2rem}
 .fingerprint{white-space:pre-wrap;overflow-wrap:anywhere;font-size:clamp(.8125rem,3.3vw,1rem)}
 </style>
-<main><small>HORIZON &nbsp; / &nbsp; BUILD 8 &nbsp; / &nbsp; AMD64</small>
+<main><small>HORIZON &nbsp; / &nbsp; 0.18.0 &nbsp; / &nbsp; BUILD 1 &nbsp; / &nbsp; AMD64</small>
 <h1>A5OS update archive</h1>
-<p><b>A5OS Horizon 0.17.0 · Build 8</b> for Ubuntu Desktop 26.10 is available on <strong>stable</strong> and <strong>testing</strong>. Both channels offer the same ten packages for this release.</p>
-<p>Dragging a dock icon now shows one copy under the pointer while neighboring icons slide aside. Start and its search field fade in together. Super+Enter opens a fresh Ghostty shell, and sign-in requests the highest refresh rate at the current resolution. <a href="https://github.com/a5os-project/a5os/releases/tag/v0.17.0-8">Read the release notes</a>.</p>
+<p><b>A5OS Horizon 0.18.0 · Build 1</b> for Ubuntu Desktop 26.10 is available on <strong>testing</strong>. The <strong>stable</strong> channel still offers <a href="https://github.com/a5os-project/a5os/releases/tag/v0.17.0-8">0.17.0 Build 8</a>.</p>
+<p>A5OS Session keeps your Wayland login and dock preferences. The desktop now includes a native system tray, optional clipboard history and a dictation activity indicator. <a href="https://github.com/a5os-project/a5os/releases/tag/v0.18.0-1">Read the release notes</a>.</p>
 <h2>Upgrade an existing installation</h2>
-<p>Back up your system before upgrading. If you already subscribe, run <code>sudo apt-get update</code> and preview the changes with <code>./a5os updates</code> from the matching source. Follow the <a href="https://github.com/a5os-project/a5os/blob/v0.17.0-8/docs/updates.md#subscribe-an-installed-machine">package upgrade instructions</a>, then sign out and back in to load the updated GNOME Shell extensions.</p>
-<p><strong>APT keeps Snap apps and data in place.</strong> Review the <a href="https://github.com/a5os-project/a5os/blob/v0.17.0-8/README.md#moving-from-snap">backup and migration steps</a> before switching to Chromium from Flathub. The separate <code>./a5os apply</code> step asks for confirmation before removing Snap.</p>
-<p>The original archive address still works. To switch sites, keep your verified signing key and your chosen suite. <a href="https://github.com/a5os-project/a5os/blob/v0.17.0-8/docs/updates.md#move-an-existing-testing-subscription">Review the steps for testing subscribers</a> before applying the change.</p>
+<p><strong>Coming from 0.17 or earlier?</strong> Back up your data and <a href="https://github.com/a5os-project/a5os/blob/v0.18.0-1/docs/updates.md#upgrading-from-an-earlier-release">refresh your APT subscription</a> using the 0.18 source. Older subscriptions omit the new <code>a5os-session</code> package. Keep your existing channel, address and trusted key.</p>
+<p>Run <code>sudo apt-get update</code>, then preview your upgrade with <code>./a5os updates</code>. Follow the <a href="https://github.com/a5os-project/a5os/blob/v0.18.0-1/docs/updates.md#subscribe-an-installed-machine">package upgrade instructions</a> and sign out and back in.</p>
+<p>APT keeps Ubuntu’s existing session packages and Snap data in place. To complete the transition, read the <a href="https://github.com/a5os-project/a5os/blob/v0.18.0-1/README.md#moving-from-snap">backup and migration guide</a> and review <code>./a5os plan</code> before running <code>./a5os apply</code>. The transformation asks for confirmation before removing Snap.</p>
 <h2>Verify the signing key</h2>
 <p>Confirm this full fingerprint with the publisher through a separate trusted channel before using the <a href="apt/a5os-archive-keyring.gpg">public key</a>. A copy from this site alone cannot establish trust.</p>
 <pre class="fingerprint">70008C67B20C96DF473143043A516ABD59B839C7</pre>
 <h2>Choose an update channel</h2>
 <p>Choose <a href="apt/dists/stonking-stable/InRelease">stable</a> for everyday use. Choose <a href="apt/dists/stonking-testing/InRelease">testing</a> to try upcoming builds in a disposable VM. Keep one A5OS source active.</p>
 <h3>Preview the stable channel</h3>
-<p>Run from the <a href="https://github.com/a5os-project/a5os/tree/2dc30b1196f415f0400758a62b023f67c3e509a0">matching A5OS source tree</a>. This prints a proposed APT source. It leaves system settings unchanged.</p>
+<p>Run from the <a href="https://github.com/a5os-project/a5os/tree/31b9b646f1c8a75eed840a8e5d9befc3d7c4cc56">matching A5OS source tree</a>. This prints a proposed APT source. It leaves system settings unchanged.</p>
 <pre>archive=https://a5os-project.github.io/archive/apt
 key=a5os-archive-keyring.gpg
 curl -fsSLo "$key" "$archive/$key"
@@ -28,33 +28,34 @@ gpg --show-keys --with-fingerprint "$key"
 fingerprint=70008C67B20C96DF473143043A516ABD59B839C7
 ./a5os channel stable "$archive" \
   --key "$key" --fingerprint "$fingerprint"</pre>
-<p>After independently verifying the fingerprint, review the <a href="https://github.com/a5os-project/a5os/blob/v0.17.0-8/docs/updates.md#subscribe-an-installed-machine">subscription and recovery guide</a>. For a testing preview, replace <code>stable</code> with <code>testing</code> in the command above. Keep the system security repositories enabled.</p>
-<hr><h2 id="source">Source for Horizon 0.17.0 · Build 8</h2>
-<p><a href="source/0.17.0-8/a5os-horizon-0.17.0-8.tar.gz">a5os-horizon-0.17.0-8.tar.gz</a> <small>30.8 MiB</small></p>
-<p>Read the <a href="source/0.17.0-8/README.txt">build instructions</a>. Verify the <a href="source/0.17.0-8/SHA256SUMS">source checksums</a> with the <a href="source/0.17.0-8/SHA256SUMS.asc">detached signature</a> and your previously verified archive key. The signed list covers <a href="source/0.17.0-8/PACKAGES.sha256">all ten package checksums</a>.</p>
+<p>After independently verifying the fingerprint, review the <a href="https://github.com/a5os-project/a5os/blob/v0.18.0-1/docs/updates.md#subscribe-an-installed-machine">subscription and recovery guide</a>. For a testing preview, replace <code>stable</code> with <code>testing</code> in the command above. Keep the system security repositories enabled.</p>
+<hr><h2 id="source">Source for Horizon 0.18.0 · Build 1</h2>
+<p><a href="https://github.com/a5os-project/a5os/releases/download/v0.18.0-1/a5os-horizon-0.18.0-1.tar.gz">a5os-horizon-0.18.0-1.tar.gz</a> <small>30.9 MiB</small></p>
+<p>Download the 23 named <a href="https://github.com/a5os-project/a5os/releases/tag/v0.18.0-1">GitHub release assets</a> and follow the <a href="source/0.18.0-1/README.txt">build instructions</a>. Verify the <a href="source/0.18.0-1/SHA256SUMS">checksums</a> with the <a href="source/0.18.0-1/SHA256SUMS.asc">detached signature</a> and your trusted archive key. The signed list covers the sources, licenses and <a href="source/0.18.0-1/PACKAGES.sha256">all eleven package hashes</a>.</p>
 <h3>Dependencies and licenses</h3>
 <ul>
-<li><a href="source/0.17.0-8/Apache-2.0">Apache-2.0</a> <small>12 KiB</small></li>
-<li><a href="source/0.17.0-8/DEPENDENCIES.txt">DEPENDENCIES.txt</a> <small>17 KiB</small></li>
-<li><a href="source/0.17.0-8/Flow-copyright.txt">Flow-copyright.txt</a> <small>2 KiB</small></li>
-<li><a href="source/0.17.0-8/GNOME-Shell-copyright.txt">GNOME-Shell-copyright.txt</a> <small>3 KiB</small></li>
-<li><a href="source/0.17.0-8/GPL-2">GPL-2</a> <small>18 KiB</small></li>
-<li><a href="source/0.17.0-8/GPL-3">GPL-3</a> <small>35 KiB</small></li>
-<li><a href="source/0.17.0-8/LGPL-2.1">LGPL-2.1</a> <small>26 KiB</small></li>
-<li><a href="source/0.17.0-8/LGPL-3">LGPL-3</a> <small>8 KiB</small></li>
-<li><a href="source/0.17.0-8/LICENSE">LICENSE</a> <small>2 KiB</small></li>
-<li><a href="source/0.17.0-8/MPL-2.0">MPL-2.0</a> <small>17 KiB</small></li>
-<li><a href="source/0.17.0-8/Plymouth-COPYING.txt">Plymouth-COPYING.txt</a> <small>3 KiB</small></li>
-<li><a href="source/0.17.0-8/Portal-copyright.txt">Portal-copyright.txt</a> <small>3 KiB</small></li>
-<li><a href="source/0.17.0-8/Sculta-copyright.txt">Sculta-copyright.txt</a> <small>1 KiB</small></li>
-<li><a href="source/0.17.0-8/cargo-dependencies.tar">cargo-dependencies.tar</a> <small>81.3 MiB</small></li>
-<li><a href="source/0.17.0-8/flow-torrent-0.1.2.tar.gz">flow-torrent-0.1.2.tar.gz</a> <small>2.5 MiB</small></li>
-<li><a href="source/0.17.0-8/librqbit-LICENSE.txt">librqbit-LICENSE.txt</a> <small>11 KiB</small></li>
-<li><a href="source/0.17.0-8/platform-sources.tar">platform-sources.tar</a> <small>4.1 MiB</small></li>
-<li><a href="source/0.17.0-8/sculta-0.5.1.tar.gz">sculta-0.5.1.tar.gz</a> <small>7.8 MiB</small></li>
+<li><a href="source/0.18.0-1/Apache-2.0">Apache-2.0</a> <small>12 KiB</small></li>
+<li><a href="source/0.18.0-1/DEPENDENCIES.txt">DEPENDENCIES.txt</a> <small>17 KiB</small></li>
+<li><a href="source/0.18.0-1/Flow-copyright.txt">Flow-copyright.txt</a> <small>2 KiB</small></li>
+<li><a href="source/0.18.0-1/GNOME-Shell-copyright.txt">GNOME-Shell-copyright.txt</a> <small>3 KiB</small></li>
+<li><a href="source/0.18.0-1/GPL-2">GPL-2</a> <small>18 KiB</small></li>
+<li><a href="source/0.18.0-1/GPL-3">GPL-3</a> <small>35 KiB</small></li>
+<li><a href="source/0.18.0-1/LGPL-2.1">LGPL-2.1</a> <small>26 KiB</small></li>
+<li><a href="source/0.18.0-1/LGPL-3">LGPL-3</a> <small>8 KiB</small></li>
+<li><a href="source/0.18.0-1/LICENSE">LICENSE</a> <small>2 KiB</small></li>
+<li><a href="source/0.18.0-1/MPL-2.0">MPL-2.0</a> <small>17 KiB</small></li>
+<li><a href="source/0.18.0-1/Plymouth-COPYING.txt">Plymouth-COPYING.txt</a> <small>3 KiB</small></li>
+<li><a href="source/0.18.0-1/Portal-copyright.txt">Portal-copyright.txt</a> <small>3 KiB</small></li>
+<li><a href="source/0.18.0-1/Sculta-copyright.txt">Sculta-copyright.txt</a> <small>1 KiB</small></li>
+<li><a href="https://github.com/a5os-project/a5os/releases/download/v0.18.0-1/cargo-dependencies.tar">cargo-dependencies.tar</a> <small>81.3 MiB</small></li>
+<li><a href="https://github.com/a5os-project/a5os/releases/download/v0.18.0-1/flow-torrent-0.1.2.tar.gz">flow-torrent-0.1.2.tar.gz</a> <small>2.5 MiB</small></li>
+<li><a href="source/0.18.0-1/librqbit-LICENSE.txt">librqbit-LICENSE.txt</a> <small>11 KiB</small></li>
+<li><a href="https://github.com/a5os-project/a5os/releases/download/v0.18.0-1/platform-sources.tar">platform-sources.tar</a> <small>4.1 MiB</small></li>
+<li><a href="https://github.com/a5os-project/a5os/releases/download/v0.18.0-1/sculta-0.5.1.tar.gz">sculta-0.5.1.tar.gz</a> <small>7.8 MiB</small></li>
 </ul>
 <hr><h2>Earlier builds and installation media</h2>
-<p>No ISO has been published for 0.17.0 Build 8. This channel distributes Debian packages and their sources.</p>
+<p>No ISO has been published for 0.18.0 Build 1. This archive distributes Debian packages and links to their sources.</p>
+<p>Horizon 0.17.0 · Build 8 &nbsp; <a href="source/0.17.0-8/README.txt">Source inventory</a> · <a href="source/0.17.0-8/SHA256SUMS">Checksums</a> · <a href="source/0.17.0-8/SHA256SUMS.asc">Signature</a> · <a href="https://github.com/a5os-project/a5os/releases/tag/v0.17.0-8">Release</a></p>
 <p>Horizon 0.17.0 · Build 7 &nbsp; <a href="source/0.17.0-7/README.txt">Source inventory</a> · <a href="source/0.17.0-7/SHA256SUMS">Checksums</a> · <a href="source/0.17.0-7/SHA256SUMS.asc">Signature</a> · <a href="https://github.com/a5os-project/a5os/releases/tag/v0.17.0-7">Release</a></p>
 <p>Horizon 0.17.0 · Build 6 &nbsp; <a href="source/0.17.0-6/README.txt">Source inventory</a> · <a href="source/0.17.0-6/SHA256SUMS">Checksums</a> · <a href="source/0.17.0-6/SHA256SUMS.asc">Signature</a> · <a href="https://github.com/a5os-project/a5os/releases/tag/v0.17.0-6">Release</a></p>
 <p>Horizon 0.15.1 · Build 5.1 &nbsp; <a href="source/0.15.1-5.1/README.txt">Source inventory</a> · <a href="source/0.15.1-5.1/SHA256SUMS">Checksums</a> · <a href="source/0.15.1-5.1/SHA256SUMS.asc">Signature</a> · <a href="https://github.com/a5os-project/a5os/releases/tag/v0.15.1-5.1">Release</a></p>
