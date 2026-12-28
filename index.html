@@ -7,13 +7,14 @@ h1,h2{line-height:1.2;letter-spacing:-.03em}h1{font-size:clamp(2rem,6vw,3rem)}h2
 </style>
 <main><small>HORIZON &nbsp; / &nbsp; BUILD 5 &nbsp; / &nbsp; AMD64</small>
 <h1>A5OS testing archive</h1>
-<p><b>A5OS 0.15.1</b> for disposable test systems. This preview can change your desktop and sign-in. Take a VM snapshot before installing updates.</p>
+<p><b>A5OS 0.15.1</b> for disposable test systems. This historical build predates the <a href="https://github.com/andershfranzen/a5os/commit/2a4ae75058d06ab6a2fd76fe24e7be78f6e1f890">Harbor ZIP security fixes</a>. It can change your desktop and sign-in. Take a VM snapshot before installing updates.</p>
+<p>Moving from <code>andershfranzen.github.io/a5os/apt</code>? Keep your verified signing key and the <code>stonking-testing</code> suite. Use the new archive address below. <a href="https://github.com/andershfranzen/a5os/blob/main/docs/updates.md#subscribe-an-installed-machine">Review the subscription steps</a> before applying the change.</p>
 <h2>Verify the signing key</h2>
 <p>Confirm this full fingerprint with the publisher through a separate trusted channel before using the <a href="apt/a5os-archive-keyring.gpg">public key</a>. A copy from this site alone cannot establish trust.</p>
 <pre>70008C67B20C96DF473143043A516ABD59B839C7</pre>
 <h2>Preview the testing channel</h2>
 <p>Run from the <a href="https://github.com/andershfranzen/a5os/tree/c5f930a5dbc0c8c3bab98f7c63e336c21a89c58d">matching A5OS source tree</a>. This prints a proposed APT source. It leaves system settings unchanged.</p>
-<pre>archive=https://andershfranzen.github.io/a5os/apt
+<pre>archive=https://a5os-project.github.io/archive/apt
 key=a5os-archive-keyring.gpg
 curl -fsSLo "$key" "$archive/$key"
 gpg --show-keys --with-fingerprint "$key"
