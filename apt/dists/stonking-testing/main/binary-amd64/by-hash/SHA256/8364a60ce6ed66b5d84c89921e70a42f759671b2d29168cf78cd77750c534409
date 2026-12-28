@@ -1,0 +1,308 @@
+Package: a5os-apps
+Version: 0.15.1+ubuntu26.10.5
+Architecture: amd64
+Maintainer: A5OS <maintainers@a5os.invalid>
+Depends: libmpv2, poppler-utils, tesseract-ocr, tesseract-ocr-eng, imagemagick, util-linux, udisks2, gnome-online-accounts-gtk, wireplumber, bluez, network-manager, cups-client, accountsservice, colord, libadwaita-1-0 (>= 1.6~beta), libc6 (>= 2.39), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.4.10), libegl1, libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.31.1), libgl1, libglib2.0-0t64 (>= 2.64.0), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.13.8), libpango-1.0-0 (>= 1.18.0)
+Filename: pool/0.15.1+ubuntu26.10.5/a5os-apps_0.15.1+ubuntu26.10.5_amd64.deb
+Size: 1300240
+SHA256: df91e5cc63d4d60bdf86f3535cf9692cc7c280c2808121b6dcbbec092404095f
+Section: utils
+Priority: optional
+Description: A5OS desktop applications
+ Settings, Preview, Editor, Player, Calculator and Disks built with Rust and GTK 4.
+
+Package: a5os-desktop
+Version: 0.15.1+ubuntu26.10.5
+Architecture: all
+Maintainer: A5OS <maintainers@a5os.invalid>
+Depends: a5os-harbor (>= 0.15.1+ubuntu26.10.5), a5os-lumen (>= 0.15.1+ubuntu26.10.5), a5os-screen-capture (>= 0.15.1+ubuntu26.10.5),
+ a5os-apps (>= 0.15.1+ubuntu26.10.5), flow-torrent (>= 0.1.2-1+a5os1), a5os-sculta (>= 0.5.1-1+a5os1) | sculta,
+ python3-apt, gpg,
+ git, ripgrep, fd-find, tmux, xvfb, xauth, openbox, xdotool, imagemagick, dbus-daemon, util-linux,
+ a5os-session-base (= 0.15.1+ubuntu26.10.5), ubuntu-session, ubuntu-settings, yaru-theme-gtk,
+ gnome-shell-ubuntu-extensions, fonts-inter, fonts-ubuntu,
+ plymouth-theme-spinner, plymouth-label,
+ ghostty, fonts-jetbrains-mono, starship, xdg-terminal-exec, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1,
+ gnome-control-center, libglib2.0-bin, ubuntu-drivers-common, update-manager, pkexec, snapd, fastfetch,
+ build-essential, git-lfs, cmake, ninja-build, pkg-config, gdb, clang, clangd,
+ python3-venv, python3-pip, pipx, uv, nodejs, npm, golang-go, rustc, cargo,
+ jq, shellcheck, fzf, zoxide, bat, eza, tree,
+ gh, lazygit, git-delta, sqlite3, postgresql-client, redis-tools, httpie,
+ yq, hyperfine, btop, iotop, nvtop, ffmpeg, poppler-utils,
+ tesseract-ocr, rsync, unzip, 7zip, parallel, curl, wl-clipboard,
+ podman, buildah, podman-compose, uidmap, fuse-overlayfs, slirp4netns
+Provides: x-terminal-emulator
+Filename: pool/0.15.1+ubuntu26.10.5/a5os-desktop_0.15.1+ubuntu26.10.5_all.deb
+Size: 13989874
+SHA256: 6188c52c39cd39086aaf4f8198d200314fd926dd3878848cfe1cbfe05664e296
+Section: metapackages
+Priority: optional
+Description: A5OS desktop and development tools for Ubuntu 26.10
+ Includes Settings, Preview, Editor, Player, Calculator, Disks,
+ Lumen, Files, Screen Capture, Ghostty, Flow, Sculta, A5OS Dock, agent
+ workspaces, A5OS Welcome, Fastfetch, the boot theme, compilers, language runtimes, database clients,
+ media utilities and rootless container tooling.
+ Local preferences remain editable.
+X-A5os-Release: Horizon
+
+Package: a5os-greeter
+Version: 0.15.1+ubuntu26.10.5
+Architecture: amd64
+Maintainer: A5OS <maintainers@a5os.invalid>
+Depends: cage (>= 0.3.1), ubuntu-session, fonts-lato, wlr-randr, xkb-data, speech-dispatcher, speech-dispatcher-espeak-ng, gnome-keyring, libpam-gnome-keyring, gnome-shell (>= 51), gnome-shell (<< 52), libc6 (>= 2.39), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.54.0), libgtk-4-1 (>= 4.21.5), libpam0g (>= 0.99.7.1), libsystemd0
+Suggests: greetd (>= 0.10.3)
+Filename: pool/0.15.1+ubuntu26.10.5/a5os-greeter_0.15.1+ubuntu26.10.5_amd64.deb
+Size: 462950
+SHA256: 4827446d89e6b8407b7e48f1512723c9d4892ecbd8d5f650d42187019756e268
+Section: x11
+Priority: optional
+Description: A5OS Wayland sign-in frontend for greetd
+ Keyboard-first GTK greeter for the Ubuntu GNOME session.
+ Activation requires separate configuration of greetd by an administrator.
+
+Package: a5os-harbor
+Version: 0.15.1+ubuntu26.10.5
+Architecture: amd64
+Maintainer: A5OS <maintainers@a5os.invalid>
+Depends: libadwaita-1-0 (>= 1.5~beta), libarchive13t64 (>= 3.3.3), libc6 (>= 2.39), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.2.4), libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.31.1), libglib2.0-0t64 (>= 2.66.0), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.12.0), libpango-1.0-0 (>= 1.14.0), libgnome-desktop-4-2t64, gvfs, gvfs-backends, desktop-file-utils
+Recommends: tinysparql, localsearch, poppler-utils, ffmpeg, gvfs-fuse, xdg-utils
+Filename: pool/0.15.1+ubuntu26.10.5/a5os-harbor_0.15.1+ubuntu26.10.5_amd64.deb
+Size: 3339350
+SHA256: 7feff37dada2f3273e2aeb3b871067e321fd650572840b3c1a851395d1991f96
+Section: utils
+Priority: optional
+Description: Files, the integrated file manager for A5OS
+ Browse local and remote files, manage archives, preview documents,
+ and find items through GNOME Shell.
+
+Package: a5os-lumen
+Version: 0.15.1+ubuntu26.10.5
+Architecture: amd64
+Maintainer: A5OS <maintainers@a5os.invalid>
+Depends: gnome-shell (>= 51), gnome-shell (<< 52), libc6 (>= 2.34), libcairo2 (>= 1.2.4), libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.60.0), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.12.0), libpango-1.0-0 (>= 1.14.0)
+Filename: pool/0.15.1+ubuntu26.10.5/a5os-lumen_0.15.1+ubuntu26.10.5_amd64.deb
+Size: 554822
+SHA256: 474b03b5f8b1708d6f4483ef3cf23ac728004829a4f316e37f45d39dc42a5e7f
+Section: x11
+Priority: optional
+Description: A5OS Dock, application launcher and window switcher
+ Native Rust and GTK4 applications for the A5OS desktop. Includes the
+ Super key integration. The desktop package supplies the dock bridge.
+
+Package: a5os-screen-capture
+Version: 0.15.1+ubuntu26.10.5
+Architecture: amd64
+Maintainer: A5OS <maintainers@a5os.invalid>
+Depends: gnome-shell (>= 51), gnome-shell (<< 52), libc6 (>= 2.35), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.14.0), libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.54.0), libgtk-4-1 (>= 4.12.0), libpango-1.0-0 (>= 1.18.0)
+Filename: pool/0.15.1+ubuntu26.10.5/a5os-screen-capture_0.15.1+ubuntu26.10.5_amd64.deb
+Size: 335924
+SHA256: 2645a864647bcde8a2addc2531ca96a0d5a6b664871bd0c850afde1b236ecc49
+Section: graphics
+Priority: optional
+Description: Screen Capture and annotation tools for A5OS
+ A native Rust and GTK 4 screenshot tool for GNOME Wayland.
+
+Package: a5os-sculta
+Version: 0.5.1-1+a5os1
+Architecture: amd64
+Maintainer: A5OS <maintainers@a5os.invalid>
+Conflicts: sculta
+Filename: pool/0.15.1+ubuntu26.10.5/a5os-sculta_0.5.1-1+a5os1_amd64.deb
+Size: 2697968
+SHA256: 6ea0100576976ba03a71c39239952d56e99e56cf1de8b5fd150222a83ed96aef
+Section: graphics
+Priority: optional
+Homepage: https://sculta.app/
+Description: Sculta headless 3D modeling engine for A5OS
+ Evaluate Sculta-Pipe models, inspect meshes, export geometry and render
+ previews locally with the standalone Rust command-line tool.
+
+Package: a5os-session-base
+Version: 0.15.1+ubuntu26.10.5
+Architecture: amd64
+Maintainer: A5OS <maintainers@a5os.invalid>
+Depends: a5os-greeter (= 0.15.1+ubuntu26.10.5), greetd (>= 0.10.3),
+ xdg-desktop-portal-gnome (= 51.0-0ubuntu1+a5os1), xdg-desktop-portal-gtk, alsa-base,
+ alsa-utils,
+ anacron,
+ at-spi2-core,
+ bc,
+ ca-certificates,
+ dmz-cursor-theme,
+ fontconfig,
+ fonts-dejavu-core,
+ foomatic-db-compressed-ppds,
+ ghostscript,
+ gnome-control-center,
+ gnome-menus,
+ gnome-session-canberra,
+ gnome-settings-daemon,
+ gnome-shell,
+ gnome-shell-ubuntu-extensions,
+ gstreamer1.0-alsa,
+ gstreamer1.0-packagekit,
+ gstreamer1.0-plugins-base-apps,
+ inputattach,
+ iw,
+ language-selector-common,
+ language-selector-gnome,
+ libatk-adaptor,
+ libnotify-bin,
+ libsasl2-modules,
+ openprinting-ppds,
+ pipewire-pulse,
+ printer-driver-pnm2ppa,
+ rfkill,
+ software-properties-common,
+ spice-vdagent,
+ ubuntu-drivers-common,
+ ubuntu-release-upgrader-gtk,
+ ubuntu-session,
+ ubuntu-settings,
+ unzip,
+ update-manager,
+ update-notifier,
+ wireplumber,
+ wpasupplicant,
+ xdg-terminal-exec,
+ xdg-user-dirs,
+ xdg-user-dirs-gtk,
+ xkb-data,
+ yelp,
+ zenity,
+ zip
+Recommends: apport-gtk,
+ appstream,
+ apt-config-icons-hidpi,
+ avahi-daemon,
+ baobab,
+ bluez,
+ bluez-cups,
+ brltty,
+ cloud-init,
+ cups,
+ cups-bsd,
+ cups-client,
+ cups-filters,
+ dirmngr,
+ dracut,
+ fonts-liberation,
+ fonts-noto-cjk,
+ fonts-noto-color-emoji,
+ fonts-noto-core,
+ fonts-ubuntu,
+ fwupd,
+ fwupd-signed,
+ gamemode,
+ gir1.2-gmenu-3.0,
+ gnome-bluetooth-sendto,
+ gnome-characters,
+ gnome-clocks,
+ gnome-font-viewer,
+ gnome-keyring,
+ gnome-logs,
+ gnome-remote-desktop,
+ gpg-agent,
+ gsettings-ubuntu-schemas,
+ gst-audio-thumbnailer,
+ gst-video-thumbnailer,
+ gvfs-fuse,
+ hplip,
+ ibus,
+ ibus-gtk,
+ ibus-gtk3,
+ ibus-table,
+ im-config,
+ laptop-detect,
+ libglib2.0-bin,
+ libnss-mdns,
+ libpam-fprintd,
+ libpam-gnome-keyring,
+ libpam-sss,
+ libspa-0.2-bluetooth,
+ libwmf-0.2-7-gtk,
+ network-manager,
+ network-manager-config-connectivity-ubuntu,
+ network-manager-openvpn-gnome,
+ network-manager-pptp-gnome,
+ orca,
+ packagekit,
+ pcmciautils,
+ plymouth-theme-spinner,
+ policykit-desktop-privileges,
+ printer-driver-brlaser,
+ printer-driver-c2esp,
+ printer-driver-foo2zjs,
+ printer-driver-m2300w,
+ printer-driver-min12xxw,
+ printer-driver-ptouch,
+ printer-driver-pxljr,
+ printer-driver-sag-gdi,
+ printer-driver-splix,
+ resources,
+ seahorse,
+ snapd,
+ speech-dispatcher,
+ sq,
+ systemd-oomd,
+ ubuntu-wallpapers,
+ whoopsie,
+ wsdd,
+ xcursor-themes,
+ xdg-desktop-portal-gnome,
+ xdg-utils,
+ yaru-theme-gnome-shell,
+ yaru-theme-gtk,
+ yaru-theme-icon,
+ yaru-theme-sound
+Suggests: kdump-tools
+Provides: packagekit-installer
+Filename: pool/0.15.1+ubuntu26.10.5/a5os-session-base_0.15.1+ubuntu26.10.5_amd64.deb
+Size: 3552
+SHA256: cc101800a5ab4345817521ab08fef31a08c8d56fa8f457769d3a665fcb367b35
+Section: metapackages
+Priority: optional
+Description: A5OS desktop base with greetd
+ Retains Ubuntu Desktop package relationships without requiring GDM or Nautilus.
+X-Ubuntu-Desktop-Minimal-Version: 1.577
+X-Ubuntu-Desktop-Version: 1.577
+
+Package: flow-torrent
+Version: 0.1.2-1+a5os1
+Architecture: amd64
+Maintainer: Flow contributors <140062222+andershfranzen@users.noreply.github.com>
+Depends: libgtk-4-1 (>= 4.12), librsvg2-common, libssl3t64, libc6 (>= 2.39), libgcc-s1, adwaita-icon-theme
+Filename: pool/0.15.1+ubuntu26.10.5/flow-torrent_0.1.2-1+a5os1_amd64.deb
+Size: 3958526
+SHA256: fcebf3f679770074e8ffeadc7de0ec81e16ee94c353697bcb8ff65310aaa05e0
+Description: Native GTK4 BitTorrent client
+
+Package: xdg-desktop-portal-gnome
+Version: 51.0-0ubuntu1+a5os1
+Architecture: amd64
+Maintainer: A5OS <maintainers@a5os.invalid>
+Installed-Size: 776
+Depends: default-dbus-session-bus | dbus-session-bus, gsettings-desktop-schemas (>= 50~), xdg-desktop-portal (>= 1.17.1), xdg-desktop-portal-gtk, dconf-gsettings-backend | gsettings-backend, libadwaita-1-0 (>= 1.7~alpha), libc6 (>= 2.38), libcairo2 (>= 1.2.4), libfontconfig1 (>= 2.12.6), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.83.0), libgnome-bg-4-2t64 (>= 3.17.92), libgnome-desktop-4-2t64 (>= 3.17.92), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.21), libwayland-client0 (>= 1.20.0), libx11-6
+Recommends: gnome-settings-daemon, gnome-shell (>= 48~) | budgie-desktop (>= 10.7.2-0.1~), papers
+Suggests: accountsservice
+Breaks: budgie-desktop (<< 10.7.2-0.1~), gnome-shell (<< 48~)
+Provides: xdg-desktop-portal-backend (= 1.7.1)
+Filename: pool/0.15.1+ubuntu26.10.5/xdg-desktop-portal-gnome_51.0-0ubuntu1+a5os1_amd64.deb
+Size: 164514
+SHA256: 13712356c2008ea3bf14cd002b4d6236a8223b90f94c4d4a590a467742d86e33
+Section: gnome
+Priority: optional
+Multi-Arch: foreign
+Homepage: https://gitlab.gnome.org/GNOME/xdg-desktop-portal-gnome
+Description: GNOME portal backend with file selection delegated to GTK
+ xdg-desktop-portal-gnome provides a GNOME implementation for the
+ desktop-agnostic xdg-desktop-portal service. This allows sandboxed
+ applications to request services from outside the sandbox using
+ GNOME services (session manager, screenshot provider, Shell) or
+ GNOME-style user interfaces.
+ .
+ Non-GNOME GTK-based desktop environments should normally use
+ xdg-desktop-portal-gtk or their own portal implementation instead of
+ this one.
+Original-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+
