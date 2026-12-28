@@ -1,12 +1,12 @@
 Package: a5os-apps
-Version: 0.17.0+ubuntu26.10.8
+Version: 0.18.0+ubuntu26.10.1
 Architecture: amd64
 Maintainer: A5OS <maintainers@a5os.invalid>
-Depends: libmpv2, poppler-utils, tesseract-ocr, tesseract-ocr-eng, imagemagick, util-linux, udisks2, packagekit, gnome-online-accounts-gtk, wireplumber, bluez, network-manager, cups-client, accountsservice, colord, libadwaita-1-0 (>= 1.6~beta), libc6 (>= 2.39), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.4.10), libegl1, libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.31.1), libgl1, libglib2.0-0t64 (>= 2.64.0), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.13.8), libpango-1.0-0 (>= 1.18.0), libx11-6
+Depends: libmpv2, poppler-utils, tesseract-ocr, tesseract-ocr-eng, imagemagick, util-linux, udisks2, packagekit, gnome-online-accounts-gtk, wireplumber, bluez, network-manager, cups-client, accountsservice, colord, libadwaita-1-0 (>= 1.6~beta), libc6 (>= 2.39), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.4.10), libegl1, libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.31.1), libgl1, libglib2.0-0t64 (>= 2.68.0), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.13.8), libpango-1.0-0 (>= 1.18.0), libx11-6
 Provides: btop
-Filename: pool/0.17.0-8/a5os-apps_0.17.0-8_amd64.deb
-Size: 2107824
-SHA256: edb6110705b557861078c6380f029595112012a09795f1ad331bd0064ca80c43
+Filename: pool/0.18.0-1/a5os-apps_0.18.0-1_amd64.deb
+Size: 2306984
+SHA256: 811b9e33a0296b1175d4674a3f78a4ce4ac01cf58f725d4cfafd1b774df95460
 Section: utils
 Priority: optional
 Description: A5OS desktop applications
@@ -14,18 +14,18 @@ Description: A5OS desktop applications
  Includes the a5top terminal monitor.
 
 Package: a5os-desktop
-Version: 0.17.0+ubuntu26.10.8
+Version: 0.18.0+ubuntu26.10.1
 Architecture: all
 Maintainer: A5OS <maintainers@a5os.invalid>
-Depends: a5os-harbor (>= 0.17.0+ubuntu26.10.8), a5os-lumen (>= 0.17.0+ubuntu26.10.8), a5os-screen-capture (>= 0.17.0+ubuntu26.10.8),
- a5os-apps (>= 0.17.0+ubuntu26.10.8), flow-torrent (>= 0.1.2-1+a5os1), a5os-sculta (>= 0.5.1-1+a5os2) | sculta,
+Depends: a5os-harbor (>= 0.18.0+ubuntu26.10.1), a5os-lumen (>= 0.18.0+ubuntu26.10.1), a5os-screen-capture (>= 0.18.0+ubuntu26.10.1),
+ a5os-apps (>= 0.18.0+ubuntu26.10.1), flow-torrent (>= 0.1.2-1+a5os1), a5os-sculta (>= 0.5.1-1+a5os2) | sculta,
  python3-apt, gpg,
  git, ripgrep, fd-find, tmux, xvfb, xauth, openbox, xdotool, imagemagick, dbus-daemon, util-linux,
  x11-utils, x11-xserver-utils, xdg-dbus-proxy, tigervnc-scraping-server, tigervnc-viewer, python3-pyatspi,
  python3-pil, libsecret-1-dev, mesa-utils, vulkan-tools, fonts-noto-core, fonts-noto-mono,
  wget, bc, file, bsdextrautils, bind9-dnsutils, time, iw, just, tokei, tig, cloc, yt-dlp, node-corepack,
- a5os-session-base (= 0.17.0+ubuntu26.10.8), ubuntu-session, ubuntu-settings, yaru-theme-gtk,
- gnome-shell-ubuntu-extensions, fonts-inter, fonts-ubuntu,
+ a5os-session-base (= 0.18.0+ubuntu26.10.1), ubuntu-settings, yaru-theme-gtk,
+ fonts-inter, fonts-ubuntu,
  plymouth-theme-spinner, plymouth-label,
  ghostty, fonts-jetbrains-mono, starship, xdg-terminal-exec, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1,
  gnome-control-center, libglib2.0-bin, ubuntu-drivers-common, update-manager, update-notifier, apport-gtk, pkexec, fastfetch,
@@ -38,9 +38,9 @@ Depends: a5os-harbor (>= 0.17.0+ubuntu26.10.8), a5os-lumen (>= 0.17.0+ubuntu26.1
  tesseract-ocr, rsync, unzip, 7zip, parallel, curl, wl-clipboard,
  podman, buildah, podman-compose, uidmap, fuse-overlayfs, slirp4netns
 Provides: x-terminal-emulator
-Filename: pool/0.17.0-8/a5os-desktop_0.17.0-8_all.deb
-Size: 24304178
-SHA256: 9240269b59e608b63702c93a94bdfef275e14948b69056e0bc74729bf89dec34
+Filename: pool/0.18.0-1/a5os-desktop_0.18.0-1_all.deb
+Size: 24308914
+SHA256: 8161ade54a2dea3e518b164f753063f4512c5f2ede794d6bf5406358c6d405f3
 Section: metapackages
 Priority: optional
 Description: A5OS desktop and development tools for Ubuntu 26.10
@@ -52,14 +52,14 @@ Description: A5OS desktop and development tools for Ubuntu 26.10
 X-A5os-Release: Horizon
 
 Package: a5os-greeter
-Version: 0.17.0+ubuntu26.10.8
+Version: 0.18.0+ubuntu26.10.1
 Architecture: amd64
 Maintainer: A5OS <maintainers@a5os.invalid>
-Depends: cage (>= 0.3.1), ubuntu-session, fonts-lato, wlr-randr, xkb-data, speech-dispatcher, speech-dispatcher-espeak-ng, gnome-keyring, libpam-gnome-keyring, gnome-shell (>= 51), gnome-shell (<< 52), libc6 (>= 2.39), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.54.0), libgtk-4-1 (>= 4.21.5), libpam0g (>= 0.99.7.1), libsystemd0
+Depends: cage (>= 0.3.1), a5os-session (= 0.18.0+ubuntu26.10.1), fonts-lato, wlr-randr, xkb-data, speech-dispatcher, speech-dispatcher-espeak-ng, gnome-keyring, libpam-gnome-keyring, gnome-shell (>= 51), gnome-shell (<< 52), libc6 (>= 2.39), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.54.0), libgtk-4-1 (>= 4.21.5), libpam0g (>= 0.99.7.1), libsystemd0
 Suggests: greetd (>= 0.10.3)
-Filename: pool/0.17.0-8/a5os-greeter_0.17.0-8_amd64.deb
-Size: 491970
-SHA256: 9e91bed2b6766c760068fd614145167ff7051456f21057eb3fb9ef3bb1eef19d
+Filename: pool/0.18.0-1/a5os-greeter_0.18.0-1_amd64.deb
+Size: 491976
+SHA256: b0d7d0b938f9d01398daab9ea8bd535563c32fed6fa07f2158ccd6cba47bd46e
 Section: x11
 Priority: optional
 Description: A5OS Wayland sign-in frontend for greetd
@@ -67,14 +67,14 @@ Description: A5OS Wayland sign-in frontend for greetd
  Activation requires separate configuration of greetd by an administrator.
 
 Package: a5os-harbor
-Version: 0.17.0+ubuntu26.10.8
+Version: 0.18.0+ubuntu26.10.1
 Architecture: amd64
 Maintainer: A5OS <maintainers@a5os.invalid>
 Depends: libadwaita-1-0 (>= 1.5~beta), libarchive13t64 (>= 3.3.3), libc6 (>= 2.39), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.2.4), libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.31.1), libglib2.0-0t64 (>= 2.66.0), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.12.0), libpango-1.0-0 (>= 1.14.0), libx11-6, libgnome-desktop-4-2t64, gvfs, gvfs-backends, desktop-file-utils
 Recommends: tinysparql, localsearch, poppler-utils, ffmpeg, gvfs-fuse, xdg-utils
-Filename: pool/0.17.0-8/a5os-harbor_0.17.0-8_amd64.deb
-Size: 3467684
-SHA256: 3df0588e46e59957d208c15b558f967a4c1b8718addac3b709abf276458c82b7
+Filename: pool/0.18.0-1/a5os-harbor_0.18.0-1_amd64.deb
+Size: 3467682
+SHA256: f2f8ae42b4fef1d02fceb0f20440b2ff4b90ffa17a220f1618eb5f174967d942
 Section: utils
 Priority: optional
 Description: Files, the integrated file manager for A5OS
@@ -82,13 +82,13 @@ Description: Files, the integrated file manager for A5OS
  and find items through GNOME Shell.
 
 Package: a5os-lumen
-Version: 0.17.0+ubuntu26.10.8
+Version: 0.18.0+ubuntu26.10.1
 Architecture: amd64
 Maintainer: A5OS <maintainers@a5os.invalid>
 Depends: gnome-shell (>= 51), gnome-shell (<< 52), libc6 (>= 2.34), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.10.0), libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.60.0), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.12.0), libpango-1.0-0 (>= 1.14.0)
-Filename: pool/0.17.0-8/a5os-lumen_0.17.0-8_amd64.deb
-Size: 627432
-SHA256: 64b4053ffc3f6c29e9c77f928b4631db87cbd73b90cf6be71212baeb6903ac1e
+Filename: pool/0.18.0-1/a5os-lumen_0.18.0-1_amd64.deb
+Size: 627394
+SHA256: b377d121d93171321ed97c03bf6b06d19be05bf1ad51f99e2706339ff206ee0c
 Section: x11
 Priority: optional
 Description: A5OS Dock, application launcher and window switcher
@@ -96,13 +96,13 @@ Description: A5OS Dock, application launcher and window switcher
  Super key integration. The desktop package supplies the dock bridge.
 
 Package: a5os-screen-capture
-Version: 0.17.0+ubuntu26.10.8
+Version: 0.18.0+ubuntu26.10.1
 Architecture: amd64
 Maintainer: A5OS <maintainers@a5os.invalid>
 Depends: gnome-shell (>= 51), gnome-shell (<< 52), libc6 (>= 2.35), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.14.0), libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.54.0), libgtk-4-1 (>= 4.12.0), libpango-1.0-0 (>= 1.18.0)
-Filename: pool/0.17.0-8/a5os-screen-capture_0.17.0-8_amd64.deb
+Filename: pool/0.18.0-1/a5os-screen-capture_0.18.0-1_amd64.deb
 Size: 335924
-SHA256: 3cc2af03451c468dff1cddfbb4abd334bfd6b8a117e9e30b2adf10f72661a1e6
+SHA256: e91c2737e256c64ac413159ab7fa6c1c52dad4d9145d9b9e8d008610831db8ae
 Section: graphics
 Priority: optional
 Description: Screen Capture and annotation tools for A5OS
@@ -113,7 +113,7 @@ Version: 0.5.1-1+a5os2
 Architecture: amd64
 Maintainer: A5OS <maintainers@a5os.invalid>
 Conflicts: sculta
-Filename: pool/0.17.0-8/a5os-sculta_0.5.1-1+a5os2_amd64.deb
+Filename: pool/0.18.0-1/a5os-sculta_0.5.1-1+a5os2_amd64.deb
 Size: 3168032
 SHA256: 533ed4b6314ac0ffc02507fc6fa81ed311c5d5b85eb9c51113b4b2c6964b547b
 Section: graphics
@@ -123,11 +123,28 @@ Description: Sculta headless 3D modeling engine and MCP server for A5OS
  Evaluate Sculta-Pipe models, inspect meshes, export geometry and render
  previews locally with the CLI or the stdio MCP server.
 
-Package: a5os-session-base
-Version: 0.17.0+ubuntu26.10.8
+Package: a5os-session
+Version: 0.18.0+ubuntu26.10.1
 Architecture: amd64
 Maintainer: A5OS <maintainers@a5os.invalid>
-Depends: a5os-greeter (= 0.17.0+ubuntu26.10.8), greetd (>= 0.10.3),
+Depends: gnome-session-bin (>= 51), gnome-session-bin (<< 52~), gnome-session-common (>= 51),
+ gnome-settings-daemon, gnome-shell (>= 51), gnome-shell (<< 52~),
+ xdg-desktop-portal-gnome, xwayland, yaru-theme-gnome-shell, libc6 (>= 2.34), libgcc-s1 (>= 4.2)
+Provides: ubuntu-session (= 51)
+Filename: pool/0.18.0-1/a5os-session_0.18.0-1_amd64.deb
+Size: 199880
+SHA256: 69e7c546d217a320f32b86af3cc236cabf3300fb70dbc618b0e278a0780b6b9c
+Section: gnome
+Priority: optional
+Description: A5OS Wayland session for GNOME Shell 51
+ Supplies the GNOME session definition, GDM entry, systemd user target
+ and Shell mode generator for the A5OS desktop.
+
+Package: a5os-session-base
+Version: 0.18.0+ubuntu26.10.1
+Architecture: amd64
+Maintainer: A5OS <maintainers@a5os.invalid>
+Depends: a5os-greeter (= 0.18.0+ubuntu26.10.1), a5os-session (= 0.18.0+ubuntu26.10.1), greetd (>= 0.10.3),
  xdg-desktop-portal-gnome (= 51.0-0ubuntu1+a5os1), xdg-desktop-portal-gtk, alsa-base,
  alsa-utils,
  anacron,
@@ -144,7 +161,6 @@ Depends: a5os-greeter (= 0.17.0+ubuntu26.10.8), greetd (>= 0.10.3),
  gnome-session-canberra,
  gnome-settings-daemon,
  gnome-shell,
- gnome-shell-ubuntu-extensions,
  gstreamer1.0-alsa,
  gstreamer1.0-packagekit,
  gstreamer1.0-plugins-base-apps,
@@ -163,7 +179,6 @@ Depends: a5os-greeter (= 0.17.0+ubuntu26.10.8), greetd (>= 0.10.3),
  spice-vdagent,
  ubuntu-drivers-common,
  ubuntu-release-upgrader-gtk,
- ubuntu-session,
  ubuntu-settings,
  unzip,
  update-manager,
@@ -262,9 +277,9 @@ Recommends: apport-gtk,
  yaru-theme-sound
 Suggests: kdump-tools
 Provides: packagekit-installer
-Filename: pool/0.17.0-8/a5os-session-base_0.17.0-8_amd64.deb
-Size: 3548
-SHA256: 93f742473b43e77faab650aa752e7ff75ce97bebc3443c6556256d2811b9aba4
+Filename: pool/0.18.0-1/a5os-session-base_0.18.0-1_amd64.deb
+Size: 3538
+SHA256: 31709778132389309bfe7781ef1f3cdbdf8ecd6b1a77dd10c8763ea5861e90b2
 Section: metapackages
 Priority: optional
 Description: A5OS desktop base with greetd
@@ -277,7 +292,7 @@ Version: 0.1.2-1+a5os1
 Architecture: amd64
 Maintainer: Flow contributors <140062222+andershfranzen@users.noreply.github.com>
 Depends: libgtk-4-1 (>= 4.12), librsvg2-common, libssl3t64, libc6 (>= 2.39), libgcc-s1, adwaita-icon-theme
-Filename: pool/0.17.0-8/flow-torrent_0.1.2-1+a5os1_amd64.deb
+Filename: pool/0.18.0-1/flow-torrent_0.1.2-1+a5os1_amd64.deb
 Size: 3958526
 SHA256: fcebf3f679770074e8ffeadc7de0ec81e16ee94c353697bcb8ff65310aaa05e0
 Description: Native GTK4 BitTorrent client
@@ -292,7 +307,7 @@ Recommends: gnome-settings-daemon, gnome-shell (>= 48~) | budgie-desktop (>= 10.
 Suggests: accountsservice
 Breaks: budgie-desktop (<< 10.7.2-0.1~), gnome-shell (<< 48~)
 Provides: xdg-desktop-portal-backend (= 1.7.1)
-Filename: pool/0.17.0-8/xdg-desktop-portal-gnome_51.0-0u1+a5os1_amd64.deb
+Filename: pool/0.18.0-1/xdg-desktop-portal-gnome_51.0-0u1+a5os1_amd64.deb
 Size: 164514
 SHA256: 13712356c2008ea3bf14cd002b4d6236a8223b90f94c4d4a590a467742d86e33
 Section: gnome
