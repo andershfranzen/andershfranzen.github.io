@@ -1,11 +1,11 @@
 # A5OS archive
 
-[Testing channel](https://a5os-project.github.io/archive/) · [A5OS source](https://github.com/a5os-project/a5os) · [Update guide](https://github.com/a5os-project/a5os/blob/main/docs/updates.md)
+[Stable and testing channels](https://a5os-project.github.io/archive/) · [A5OS source](https://github.com/a5os-project/a5os) · [Update guide](https://github.com/a5os-project/a5os/blob/main/docs/updates.md)
 
 GitHub Pages serves the root of `main`. The APT base URL is
-`https://a5os-project.github.io/archive/apt`. Only the testing suite is
-published. Verify the signing fingerprint through a separate trusted
-channel before subscribing.
+`https://a5os-project.github.io/archive/apt`. Choose `stonking-stable` for
+everyday use or `stonking-testing` to evaluate candidates. Verify the
+signing fingerprint through a separate trusted channel before subscribing.
 
 The `apt/` directory holds the public certificate, signed indexes,
 by-hash files and package pool. Each directory in `source/` contains

@@ -2,12 +2,12 @@ Origin: A5OS
 Label: A5OS
 Suite: stonking-testing
 Codename: stonking-testing
-Date: Mon, 28 Dec 2026 11:09:43 GMT
-Valid-Until: Mon, 11 Jan 2027 11:09:43 GMT
+Date: Mon, 28 Dec 2026 11:44:53 GMT
+Valid-Until: Mon, 11 Jan 2027 11:44:53 GMT
 Architectures: amd64
 Components: main
 Acquire-By-Hash: yes
-X-A5OS-Version: 0.17.0+ubuntu26.10.7
+X-A5OS-Version: 0.17.0+ubuntu26.10.8
 SHA256:
- d3f0b68a4fe42eed50dff043bdbb60f983b64ebd9056112b62454d2593900db3 12361 main/binary-amd64/Packages
- e6456cc6be233e33df06ca53ea44291170d25dac83284a592c411a2745bb3e46 4476 main/binary-amd64/Packages.xz
+ 3d3220ae3bd9791d4ea63821481a2d3374bfa16e905a44d40c236f8e2314d993 12361 main/binary-amd64/Packages
+ bec24ffe2396e661941e6b588cf04fd61cb025533198d80a5f1aec623ea906c9 4464 main/binary-amd64/Packages.xz

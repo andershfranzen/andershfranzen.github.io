@@ -1,0 +1,23 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Origin: A5OS
+Label: A5OS
+Suite: stonking-stable
+Codename: stonking-stable
+Date: Mon, 28 Dec 2026 11:57:38 GMT
+Valid-Until: Mon, 11 Jan 2027 11:57:38 GMT
+Architectures: amd64
+Components: main
+Acquire-By-Hash: yes
+X-A5OS-Version: 0.17.0+ubuntu26.10.8
+SHA256:
+ 3d3220ae3bd9791d4ea63821481a2d3374bfa16e905a44d40c236f8e2314d993 12361 main/binary-amd64/Packages
+ bec24ffe2396e661941e6b588cf04fd61cb025533198d80a5f1aec623ea906c9 4464 main/binary-amd64/Packages.xz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYIAB0WIQRwAIxnsgyW30cxQwQ6UWq9Wbg5xwUCazJOsgAKCRA6UWq9Wbg5
+x+T0AQC9rS8zHFNGwkOSAU9/W6ZekDqehkdM7MzJ2yk8LJmGfgD/Swywnyimdx58
+H9OyKh4GsEwaj9QJxbOnlOKa0cnlRAI=
+=Cyey
+-----END PGP SIGNATURE-----
