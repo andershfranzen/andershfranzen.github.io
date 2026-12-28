@@ -5,9 +5,9 @@
 :root{color-scheme:dark}body{max-width:48rem;margin:auto;padding:3rem 1.25rem 5rem;background:#0e0e10;color:#f5f2ee;font:1rem/1.6 system-ui,sans-serif}
 h1,h2{line-height:1.2;letter-spacing:-.03em}h1{font-size:clamp(2rem,6vw,3rem)}h2{margin-top:2rem}a,strong{color:#ff965e}a{overflow-wrap:anywhere;text-underline-offset:.18em}pre{border:1px solid #444;border-radius:.75rem;padding:1rem;overflow:auto}code{overflow-wrap:anywhere}li{margin-block:.35rem}small{color:#c1bdb9}details{margin-top:1rem}summary{cursor:pointer}hr{border:none;border-top:1px solid #38383c;margin-block:2rem}
 </style>
-<main><small>HORIZON &nbsp; / &nbsp; BUILD 5 &nbsp; / &nbsp; UBUNTU 26.10 AMD64</small>
+<main><small>HORIZON &nbsp; / &nbsp; BUILD 5 &nbsp; / &nbsp; AMD64</small>
 <h1>A5OS testing archive</h1>
-<p>Build <b>0.15.1+ubuntu26.10.5</b> for disposable A5OS test systems. This preview can change your desktop and sign-in. Take a VM snapshot before installing updates.</p>
+<p><b>A5OS 0.15.1</b> for disposable test systems. This preview can change your desktop and sign-in. Take a VM snapshot before installing updates.</p>
 <h2>Verify the signing key</h2>
 <p>Confirm this full fingerprint with the publisher through a separate trusted channel before using the <a href="apt/a5os-archive-keyring.gpg">public key</a>. A copy from this site alone cannot establish trust.</p>
 <pre>70008C67B20C96DF473143043A516ABD59B839C7</pre>
@@ -20,8 +20,10 @@ gpg --show-keys --with-fingerprint "$key"
 fingerprint=70008C67B20C96DF473143043A516ABD59B839C7
 ./a5os channel testing "$archive" \
   --key "$key" --fingerprint "$fingerprint"</pre>
-<p>After independently verifying the fingerprint, review the <a href="https://github.com/andershfranzen/a5os/blob/c5f930a5dbc0c8c3bab98f7c63e336c21a89c58d/docs/updates.md#subscribe-an-installed-machine">subscription and recovery guide</a>. Use <code>testing</code> for this archive. Only <a href="apt/dists/stonking-testing/InRelease">stonking-testing</a> is published. Keep Ubuntu security updates enabled.</p>
-<hr><h2>Corresponding source</h2>
+<p>After independently verifying the fingerprint, review the <a href="https://github.com/andershfranzen/a5os/blob/c5f930a5dbc0c8c3bab98f7c63e336c21a89c58d/docs/updates.md#subscribe-an-installed-machine">subscription and recovery guide</a>. Use <code>testing</code> for this archive. Only <a href="apt/dists/stonking-testing/InRelease">stonking-testing</a> is published. Keep the system security repositories enabled.</p>
+<hr><h2>Installation media</h2>
+<p>The <a href="https://github.com/andershfranzen/a5os/releases/tag/v0.15.1%2Bubuntu26.10.5">Build 5 release</a> includes signed verification files and instructions for private builds. The ISO stays local. Use a disposable VM with a blank disk. Installation erases the entire selected disk without encryption.</p>
+<h2>Corresponding source</h2>
 <p>Download the <a href="source/build-5/README.txt">build instructions and source inventory</a>, <a href="source/build-5/SHA256SUMS">checksums</a> and <a href="source/build-5/SHA256SUMS.asc">detached signature</a>.</p><ul><li><a href="source/build-5/Apache-2.0">Apache-2.0</a> <small>12 KiB</small></li>
 <li><a href="source/build-5/DEPENDENCIES.txt">DEPENDENCIES.txt</a> <small>17 KiB</small></li>
 <li><a href="source/build-5/Flow-copyright.txt">Flow-copyright.txt</a> <small>2 KiB</small></li>
