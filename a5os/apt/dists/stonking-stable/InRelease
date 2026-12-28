@@ -5,19 +5,19 @@ Origin: A5OS
 Label: A5OS
 Suite: stonking-stable
 Codename: stonking-stable
-Date: Mon, 28 Dec 2026 12:48:15 GMT
-Valid-Until: Mon, 11 Jan 2027 12:48:15 GMT
+Date: Mon, 28 Dec 2026 13:38:45 GMT
+Valid-Until: Mon, 11 Jan 2027 13:38:45 GMT
 Architectures: amd64
 Components: main
 Acquire-By-Hash: yes
-X-A5OS-Version: 0.18.0+ubuntu26.10.1
+X-A5OS-Version: 0.18.0+ubuntu26.10.2
 SHA256:
- 35c0efd9815ceec7d3149e5933ef761cc9d647ede6d128948be5841d957e5d78 13082 main/binary-amd64/Packages
- 1ce055b8270a58ab813af4e08975602d904a8e804d896ec989db76ce9b9f3b64 4620 main/binary-amd64/Packages.xz
+ 53855a4ab085e076d3007ac57e0429eef4c0437b2c4076f979a458864ff5f364 13147 main/binary-amd64/Packages
+ 77f921742d2ecc309cb145425cc66b57181a0a5486743e10801ed68825c34399 4636 main/binary-amd64/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYIAB0WIQRwAIxnsgyW30cxQwQ6UWq9Wbg5xwUCazJajwAKCRA6UWq9Wbg5
-x0lmAP9wm0TmtIemLbt00KZVPiXFZXZP8jmLj0Tv5K34nIng6wD/dtHWEmbsDggI
-YqhaDktp3fSHBC6k/glpqeXZE9jhCAg=
-=rizN
+iHUEARYIAB0WIQRwAIxnsgyW30cxQwQ6UWq9Wbg5xwUCazJmZQAKCRA6UWq9Wbg5
+x9ACAQCc5bcQiUazvXqyH3P/ZJyjZdKnryjSro/kZ5+3UNy6PQD9G+RQHH+uuqMu
+KBr4dh2aBUrNfzKUKoAtxZDncuka7g4=
+=sVYq
 -----END PGP SIGNATURE-----
