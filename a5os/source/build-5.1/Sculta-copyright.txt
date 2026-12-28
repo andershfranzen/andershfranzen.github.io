@@ -1,0 +1,19 @@
+Upstream-Name: Sculta
+Source: https://github.com/wrong-nebula/sculta/tree/6b63c235f32a2a57ebeb0b914f04cd6b4e669208
+Copyright: 2026 Sculta contributors
+License: GPL-3.0-or-later
+
+Sculta is free software. You can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free
+Software Foundation, either version 3 of the License, or (at your option)
+any later version.
+
+Sculta is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY. See the GNU General Public License for more details.
+
+On Debian and Ubuntu systems the full license text is available at
+/usr/share/common-licenses/GPL-3.
+
+A5OS distributes the unmodified sculta executable from the upstream
+v0.5.1 amd64 release. The corresponding source is available at
+https://github.com/wrong-nebula/sculta/archive/6b63c235f32a2a57ebeb0b914f04cd6b4e669208.tar.gz
