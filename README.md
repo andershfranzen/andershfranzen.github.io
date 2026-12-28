@@ -1,6 +1,6 @@
 # A5OS archive
 
-[Testing channel](https://a5os-project.github.io/archive/) · [A5OS source](https://github.com/andershfranzen/a5os) · [Update guide](https://github.com/andershfranzen/a5os/blob/main/docs/updates.md)
+[Testing channel](https://a5os-project.github.io/archive/) · [A5OS source](https://github.com/a5os-project/a5os) · [Update guide](https://github.com/a5os-project/a5os/blob/main/docs/updates.md)
 
 GitHub Pages serves the root of `main`. The APT base URL is
 `https://a5os-project.github.io/archive/apt`. Only the testing suite is
