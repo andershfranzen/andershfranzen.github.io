@@ -8,7 +8,7 @@ h1,h2{line-height:1.2;letter-spacing:-.03em}h1{font-size:clamp(2rem,6vw,3rem)}h2
 </style>
 <main><small>HORIZON &nbsp; / &nbsp; BUILD 5.1 &nbsp; / &nbsp; AMD64</small>
 <h1>A5OS testing archive</h1>
-<p><b>A5OS 0.15.1+ubuntu26.10.5.1</b> for Ubuntu Desktop 26.10 on disposable test systems.</p>
+<p><b>A5OS Horizon 0.15.1 · Build 5.1</b> for Ubuntu Desktop 26.10 on disposable test systems.</p>
 <p><strong>Security update for Files</strong> · Build 5.1 includes the <a href="https://github.com/a5os-project/a5os/commit/2a4ae75058d06ab6a2fd76fe24e7be78f6e1f890">Harbor ZIP fixes</a>. It updates the <code>zip</code> library to 9.10.1.</p>
 <p>Already subscribed to testing? Take a VM snapshot, refresh APT with <code>sudo apt-get update</code> and preview the upgrade with <code>./a5os updates</code> from the matching source tree. After installing the update, sign out and back in to restart Files.</p>
 <p>The original testing address still works. To switch to the project archive, keep your verified signing key and the <code>stonking-testing</code> suite. <a href="https://github.com/a5os-project/a5os/blob/main/docs/updates.md#move-an-existing-testing-subscription">Review the subscription steps</a> before applying the change.</p>
@@ -25,36 +25,30 @@ fingerprint=70008C67B20C96DF473143043A516ABD59B839C7
 ./a5os channel testing "$archive" \
   --key "$key" --fingerprint "$fingerprint"</pre>
 <p>After independently verifying the fingerprint, review the <a href="https://github.com/a5os-project/a5os/blob/main/docs/updates.md#subscribe-an-installed-machine">subscription and recovery guide</a>. Use <code>testing</code> for this archive. Only <a href="apt/dists/stonking-testing/InRelease">stonking-testing</a> is published. Keep the system security repositories enabled.</p>
-<hr><h2>Corresponding source for Build 5.1</h2>
-<p>Read the <a href="source/build-5.1/README.txt">build instructions</a>. Verify the <a href="source/build-5.1/SHA256SUMS">source checksums</a> with the <a href="source/build-5.1/SHA256SUMS.asc">detached signature</a> and your previously verified archive key. The signed list covers <a href="source/build-5.1/PACKAGES.sha256">all ten package checksums</a>.</p>
+<hr><h2 id="source">Corresponding source for Build 5.1</h2>
+<p><a href="source/0.15.1-5.1/a5os-horizon-0.15.1-5.1.tar.gz">a5os-horizon-0.15.1-5.1.tar.gz</a> <small>29.4 MiB</small></p>
+<p>Read the <a href="source/0.15.1-5.1/README.txt">build instructions</a>. Verify the <a href="source/0.15.1-5.1/SHA256SUMS">source checksums</a> with the <a href="source/0.15.1-5.1/SHA256SUMS.asc">detached signature</a> and your previously verified archive key. The signed list covers <a href="source/0.15.1-5.1/PACKAGES.sha256">all ten package checksums</a>.</p>
+<p>The shorter filenames refer to the same signed Build 5.1 packages. If you already installed this build, no further update is needed.</p>
+<h3>Dependencies and licenses</h3>
 <ul>
-<li><a href="source/build-5.1/Apache-2.0">Apache-2.0</a> <small>12 KiB</small></li>
-<li><a href="source/build-5.1/DEPENDENCIES.txt">DEPENDENCIES.txt</a> <small>17 KiB</small></li>
-<li><a href="source/build-5.1/Flow-copyright.txt">Flow-copyright.txt</a> <small>2 KiB</small></li>
-<li><a href="source/build-5.1/GNOME-Shell-copyright.txt">GNOME-Shell-copyright.txt</a> <small>3 KiB</small></li>
-<li><a href="source/build-5.1/GPL-2">GPL-2</a> <small>18 KiB</small></li>
-<li><a href="source/build-5.1/GPL-3">GPL-3</a> <small>35 KiB</small></li>
-<li><a href="source/build-5.1/LGPL-2.1">LGPL-2.1</a> <small>26 KiB</small></li>
-<li><a href="source/build-5.1/LGPL-3">LGPL-3</a> <small>8 KiB</small></li>
-<li><a href="source/build-5.1/LICENSE">LICENSE</a> <small>2 KiB</small></li>
-<li><a href="source/build-5.1/MPL-2.0">MPL-2.0</a> <small>17 KiB</small></li>
-<li><a href="source/build-5.1/Plymouth-COPYING.txt">Plymouth-COPYING.txt</a> <small>3 KiB</small></li>
-<li><a href="source/build-5.1/Portal-copyright.txt">Portal-copyright.txt</a> <small>3 KiB</small></li>
-<li><a href="source/build-5.1/Sculta-copyright.txt">Sculta-copyright.txt</a> <small>1 KiB</small></li>
-<li><a href="source/build-5.1/a5os-horizon-0.15.1-ubuntu26.10.5.1.tar.gz">a5os-horizon-0.15.1-ubuntu26.10.5.1.tar.gz</a> <small>29.4 MiB</small></li>
-<li><a href="source/build-5.1/cargo-dependencies.tar">cargo-dependencies.tar</a> <small>81.1 MiB</small></li>
-<li><a href="source/build-5.1/flow-torrent-0.1.2.tar.gz">flow-torrent-0.1.2.tar.gz</a> <small>2.5 MiB</small></li>
-<li><a href="source/build-5.1/gnome-shell_51.0-2ubuntu3.debian.tar.xz">gnome-shell_51.0-2ubuntu3.debian.tar.xz</a> <small>153 KiB</small></li>
-<li><a href="source/build-5.1/gnome-shell_51.0-2ubuntu3.dsc">gnome-shell_51.0-2ubuntu3.dsc</a> <small>5 KiB</small></li>
-<li><a href="source/build-5.1/gnome-shell_51.0.orig.tar.xz">gnome-shell_51.0.orig.tar.xz</a> <small>2.3 MiB</small></li>
-<li><a href="source/build-5.1/librqbit-LICENSE.txt">librqbit-LICENSE.txt</a> <small>11 KiB</small></li>
-<li><a href="source/build-5.1/plymouth_24.004.60%2Bgit20250831.4a3c171d-0ubuntu10.1.debian.tar.xz">plymouth_24.004.60+git20250831.4a3c171d-0ubuntu10.1.debian.tar.xz</a> <small>135 KiB</small></li>
-<li><a href="source/build-5.1/plymouth_24.004.60%2Bgit20250831.4a3c171d-0ubuntu10.1.dsc">plymouth_24.004.60+git20250831.4a3c171d-0ubuntu10.1.dsc</a> <small>3 KiB</small></li>
-<li><a href="source/build-5.1/plymouth_24.004.60%2Bgit20250831.4a3c171d.orig.tar.xz">plymouth_24.004.60+git20250831.4a3c171d.orig.tar.xz</a> <small>1.3 MiB</small></li>
-<li><a href="source/build-5.1/sculta-0.5.1.tar.gz">sculta-0.5.1.tar.gz</a> <small>7.8 MiB</small></li>
-<li><a href="source/build-5.1/xdg-desktop-portal-gnome_51.0-0ubuntu1.debian.tar.xz">xdg-desktop-portal-gnome_51.0-0ubuntu1.debian.tar.xz</a> <small>9 KiB</small></li>
-<li><a href="source/build-5.1/xdg-desktop-portal-gnome_51.0-0ubuntu1.dsc">xdg-desktop-portal-gnome_51.0-0ubuntu1.dsc</a> <small>3 KiB</small></li>
-<li><a href="source/build-5.1/xdg-desktop-portal-gnome_51.0.orig.tar.xz">xdg-desktop-portal-gnome_51.0.orig.tar.xz</a> <small>200 KiB</small></li>
+<li><a href="source/0.15.1-5.1/Apache-2.0">Apache-2.0</a> <small>12 KiB</small></li>
+<li><a href="source/0.15.1-5.1/DEPENDENCIES.txt">DEPENDENCIES.txt</a> <small>17 KiB</small></li>
+<li><a href="source/0.15.1-5.1/Flow-copyright.txt">Flow-copyright.txt</a> <small>2 KiB</small></li>
+<li><a href="source/0.15.1-5.1/GNOME-Shell-copyright.txt">GNOME-Shell-copyright.txt</a> <small>3 KiB</small></li>
+<li><a href="source/0.15.1-5.1/GPL-2">GPL-2</a> <small>18 KiB</small></li>
+<li><a href="source/0.15.1-5.1/GPL-3">GPL-3</a> <small>35 KiB</small></li>
+<li><a href="source/0.15.1-5.1/LGPL-2.1">LGPL-2.1</a> <small>26 KiB</small></li>
+<li><a href="source/0.15.1-5.1/LGPL-3">LGPL-3</a> <small>8 KiB</small></li>
+<li><a href="source/0.15.1-5.1/LICENSE">LICENSE</a> <small>2 KiB</small></li>
+<li><a href="source/0.15.1-5.1/MPL-2.0">MPL-2.0</a> <small>17 KiB</small></li>
+<li><a href="source/0.15.1-5.1/Plymouth-COPYING.txt">Plymouth-COPYING.txt</a> <small>3 KiB</small></li>
+<li><a href="source/0.15.1-5.1/Portal-copyright.txt">Portal-copyright.txt</a> <small>3 KiB</small></li>
+<li><a href="source/0.15.1-5.1/Sculta-copyright.txt">Sculta-copyright.txt</a> <small>1 KiB</small></li>
+<li><a href="source/0.15.1-5.1/cargo-dependencies.tar">cargo-dependencies.tar</a> <small>81.1 MiB</small></li>
+<li><a href="source/0.15.1-5.1/flow-torrent-0.1.2.tar.gz">flow-torrent-0.1.2.tar.gz</a> <small>2.5 MiB</small></li>
+<li><a href="source/0.15.1-5.1/librqbit-LICENSE.txt">librqbit-LICENSE.txt</a> <small>11 KiB</small></li>
+<li><a href="source/0.15.1-5.1/platform-sources.tar">platform-sources.tar</a> <small>4.1 MiB</small></li>
+<li><a href="source/0.15.1-5.1/sculta-0.5.1.tar.gz">sculta-0.5.1.tar.gz</a> <small>7.8 MiB</small></li>
 </ul>
 <hr><h2>Earlier builds and installation media</h2>
 <p>Build 5 predates the ZIP security update. Its <a href="source/build-5/README.txt">source inventory</a>, <a href="source/build-5/SHA256SUMS">checksums</a> and <a href="source/build-5/SHA256SUMS.asc">signature</a> remain available. The <a href="https://github.com/a5os-project/a5os/releases/tag/v0.15.1%2Bubuntu26.10.5">Build 5 release</a> contains verification files for private media builds. No ISO is published for Build 5.1.</p>
