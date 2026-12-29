@@ -1,0 +1,8 @@
+A5OS Horizon 0.17.0 Builds 6, 7 and 8 use the same Rust dependencies.
+Download the shared file to this build's source directory and keep the filename cargo-dependencies.tar.
+
+https://a5os-project.github.io/archive/source/0.17.0-8/cargo-dependencies.tar
+https://andershfranzen.github.io/a5os/source/0.17.0-8/cargo-dependencies.tar
+
+Verify SHA256SUMS.asc against SHA256SUMS using the trusted archive key.
+Then run sha256sum --check SHA256SUMS for the complete source download.
